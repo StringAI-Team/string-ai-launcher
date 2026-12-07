@@ -1,0 +1,19 @@
+{
+  "mcp": "MCP", "skills": "技能", "prompts": "提示词", "types": "资源类型",
+  "search": "搜索资源", "client": "客户端", "category": "类别", "source": "来源",
+  "allClients": "全部客户端", "allCategories": "全部类别", "allSources": "全部来源", "local": "本地",
+  "categories": { "general": "通用", "image": "图像生成" },
+  "list": "资源列表", "notAdded": "未添加", "enabled": "已启用", "disabled": "已停用", "status": "状态",
+  "enabledClients": "{count}/{total} 已启用",
+  "enableItem": "启用 {name}", "disableItem": "停用 {name}", "version": "版本", "author": "作者", "path": "位置",
+  "content": "内容", "connection": "连接信息", "selectItem": "选择资源查看详情。",
+  "empty": "本机暂未发现此类资源。", "noResults": "没有匹配的资源。",
+  "backup": "备份本地定义", "backupSaved": "备份已保存：{path}",
+  "restart": "已保存，重启客户端或开启新会话后生效。",
+  "error": "无法读取或更新资源，请检查文件格式、权限、大小限制及符号链接后刷新。",
+  "conflict": "本机配置与此次修改冲突，未覆盖已有内容。请检查配置后刷新。",
+  "addToClient": "添加到 {client}", "changeKey": "更换密钥", "selectKey": "选择已有 API Key",
+  "keysError": "密钥加载失败，请先登录后刷新。", "saving": "正在保存…", "saveEnable": "保存并启用",
+  "installError": "MCP 配置保存失败，请检查登录状态、密钥状态和本机文件权限后刷新。",
+  "localCredential": "备份可能包含密钥，请勿分享。"
+}

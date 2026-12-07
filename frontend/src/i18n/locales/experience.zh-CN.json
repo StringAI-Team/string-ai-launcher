@@ -1,0 +1,56 @@
+{
+  "site": { "title": "确认打开主站网页？", "body": "即将在默认浏览器中打开 String AI 主站，是否继续？", "login": "登录并授权启动器", "keys": "管理 API Key", "confirm": "确定打开" },
+  "keys": { "createOnWebsite": "去主站创建 Key", "manage": "去主站管理", "empty": "当前没有可用的 API Key。请先到 String AI 主站创建，完成后返回并刷新列表。", "importHint": "将主站已有的密钥导入此客户端。", "autoSave": "点击密钥即可保存到此客户端。", "current": "此客户端当前保存的密钥", "saved": "当前已保存", "matched": "待确认", "unidentified": "未找到对应密钥，请重新选择。" },
+  "account": { "refresh": "刷新账户和可用密钥", "synced": "上次同步：{time}", "noUsername": "未设置用户名" },
+  "clients": {
+    "chatgptDesktop": "ChatGPT 桌面端",
+    "desktop": "桌面应用",
+    "cli": "命令行工具",
+    "descriptions": {
+      "codex_desktop": "在桌面工作区处理文件、编写代码，并交给 AI 执行任务。",
+      "workbuddy_cn": "面向日常办公，帮助处理本地文件和工作任务。",
+      "claude_desktop": "通过桌面界面对话、写作和分析文档。",
+      "codex": "在终端中使用 Codex 编写代码、执行命令和自动化任务。",
+      "claude_code": "在终端中使用 Claude 阅读、修改和调试代码。"
+    }
+  },
+  "clientAvailability": "{names} 已安装，但目前暂时无法配置，无需重新安装。请刷新客户端列表，仍不可用时联系支持。",
+  "catalogUnavailable": "客户端目录刷新失败，请检查网络和登录状态后重试。本次没有更新客户端可用状态。",
+  "availability": {
+    "LAUNCHER_ROUTING_NOT_CONFIGURED": "String AI 服务端尚未开通一键配置，请联系支持配置启动器路由。重装客户端或更换密钥无法解决；现有配置不会被修改。",
+    "LAUNCHER_ROUTING_INVALID": "服务端的启动器路由配置暂不可用，请联系支持。已安装的客户端和现有配置不会被修改。",
+    "CATALOG_UNAVAILABLE": "暂时无法确认客户端是否可配置，请检查网络和登录状态后刷新。已暂停新的配置操作，现有文件不会被修改。",
+    "CLIENT_NOT_AVAILABLE": "服务端尚未开放该客户端的配置或协议，请联系支持，无需重新安装。"
+    ,"KEY_NOT_AVAILABLE": "所选密钥已不可用，请刷新列表或去主站管理密钥。"
+    ,"KEY_CLIENT_INCOMPATIBLE": "所选密钥不可用于此客户端，请选择其他可用密钥。"
+    ,"MISSING_SECRET": "暂时无法获取所选密钥，请刷新后重试。本次没有创建或轮换任何密钥。"
+  },
+  "selection": { "noClients": "暂无可选客户端，请先到“客户端配置”检查安装和可用状态。" },
+  "connection": {
+    "testing": "正在发送 hi，等待完整回复…",
+    "busy": "已有连接测试正在进行，请等待本次测试结束。",
+    "title": "测试连接", "model": "选择模型", "cost": "使用该客户端配置中保存的 Key，真实发送一条“hi”，可能产生少量 API 费用。此项验证网关连接，不代表客户端当前会话已生效。", "send": "发送 hi 并测试", "success": "{model} 已正常回复（{latencyMs} 毫秒）。",
+    "errors": { "CONNECTION_CONFIG": "没有找到有效的 String AI 配置，请先为该客户端绑定 Key。", "CONNECTION_NETWORK": "网络不可用或请求超时，请检查网络后重试。", "CONNECTION_AUTH": "Key 无效或已撤销，请刷新密钥列表并重新配置。", "CONNECTION_BALANCE": "服务拒绝了此请求，请在主站检查账户状态。", "CONNECTION_PERMISSION": "该 Key 没有使用此模型或接口的权限。", "CONNECTION_LIMIT": "请求过于频繁或额度已达上限，请稍后再试。", "CONNECTION_GATEWAY": "网关拒绝了请求，请尝试其他已授权模型或联系支持。", "CONNECTION_OUTPUT_LIMIT": "测试达到输出额度上限，尚未完成回复。请换一个模型测试，或在客户端内验证。", "CONNECTION_RESPONSE": "没有收到完整的模型回复，本次连接验证未通过。", "CONNECTION_NO_MODELS": "该密钥暂无可用模型，请检查权限。" }
+  },
+  "guide": {
+    "desktopFirst": "建议先用 ChatGPT 桌面端，点击高亮卡片上的“配置”；也可以选择其他客户端。",
+    "installFirst": "先安装高亮的桌面应用，再进行配置；也可以选择其他客户端。",
+    "runningClient": "{name} 已在运行，可能仍使用旧密钥。请先保存工作，再重启以加载当前配置。",
+    "openExisting": "仅打开现有窗口",
+    "pageCount": "{current} / {total}",
+    "endTutorial": "结束教程",
+    "review": {
+      "signedIn": "你已完成登录授权。客户端配置会使用这个 String AI 账户的已有密钥。",
+      "clientDialog": "关闭当前配置窗口，即可返回客户端列表选择其他客户端。翻页不会关闭窗口或丢弃当前选择。",
+      "key": "登录后，点击客户端卡片的“配置”，点选主站已有的密钥即可保存；没有密钥时先去主站创建。",
+      "savedKey": "密钥已保存。点击“更换密钥”可返回列表，点选其他密钥即可保存替换。",
+      "start": "密钥保存成功后即可打开客户端。连接测试可选，会发送真实请求，可能产生少量 API 费用。"
+    },
+    "location": { "login": "先登录授权，再开始配置客户端。", "client": "找到要使用的客户端，点击卡片上的“配置”。", "unavailable": "查看客户端状态。未安装时先安装；无法配置时，刷新或按提示处理。", "key": "在高亮的列表中点选密钥即可保存；没有可用密钥时，先去主站创建，再返回刷新。", "bind": "正在保存所选密钥。", "test": "连接测试可选，点击“发送 hi 并测试”会产生真实请求，可能收取少量 API 费用。", "open": "密钥已保存，可直接点击高亮的“打开”或“重启”。连接测试不是必需步骤。", "working": "正在处理，请稍候…", "done": "配置已保存，已请求打开客户端。" },
+    "title": "新手教程", "login": "登录授权", "client": "选择客户端", "key": "绑定密钥", "start": "开始使用", "next": "下一步", "back": "上一步", "changeKey": "更换密钥", "noClient": "还没有已安装且可用的客户端。请先从下方安装，再刷新列表。", "configured": "已为 {name} 保存密钥，可直接打开客户端。", "open": "打开 {name}", "restart": "重启 {name}", "restartWarning": "请先保存正在进行的工作。重启会关闭当前客户端，并加载刚写入的配置。", "newSessionWarning": "已有终端会话仍使用旧配置，请打开新会话使用刚绑定的密钥。",
+    "progressLabel": "配置进度", "progress": "已完成 {count} / {total} 步", "probe": "真实 hi 连接测试", "launch": "打开客户端", "finish": "完成", "finished": "已请求打开 {name}", "finishedDetail": "配置已保存，启动命令已执行。请在新打开的客户端会话中继续使用。",
+    "states": { "pending": "未开始", "current": "当前步骤", "running": "进行中", "complete": "已完成", "failed": "需要处理" },
+    "actions": { "login": "先登录并授权启动器", "client": "选择一个可用的客户端", "install": "先获取客户端，再刷新安装状态", "refresh": "暂无可选客户端，请刷新可用状态", "continue": "已选好客户端，下一步选择密钥", "key": "点选已有密钥即可保存，没有时先去主站创建", "bind": "正在保存所选密钥", "test": "可选：选择模型，发送一条 hi", "open": "密钥已保存，可以打开客户端了", "working": "正在处理，请稍候…", "done": "配置流程已完成" }
+  },
+  "resources": { "title": "MCP / Skills / Prompts", "empty": "没有检测到本地定义。", "backup": "备份定义文件", "saved": "备份已保存：{path}", "scope": "仅管理本地定义文件；备份可能含有凭据，请勿分享。不会执行插件或自动同步。", "unavailable": "部分定义无法读取，未修改任何文件。", "size": "{count} 字节", "error": "无法读取或备份本地定义，请检查文件权限、格式、大小限制和符号链接。" }
+}

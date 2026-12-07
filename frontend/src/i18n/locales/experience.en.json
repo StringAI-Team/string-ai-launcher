@@ -1,0 +1,56 @@
+{
+  "site": { "title": "Open the String AI website?", "body": "This will open the main website in your default browser. Continue?", "login": "Sign in and authorize the launcher", "keys": "Manage API keys", "confirm": "Open website" },
+  "keys": { "createOnWebsite": "Create a key on website", "manage": "Manage on website", "empty": "No available API keys were found. Create a key on the String AI website, then return and refresh this list.", "importHint": "Import an existing website key into this client.", "autoSave": "Click a key to save it to this client.", "current": "Key currently saved in this client", "saved": "Currently saved", "matched": "Unconfirmed", "unidentified": "No matching key found. Select a key again." },
+  "account": { "refresh": "Refresh account and available keys", "synced": "Last synced: {time}", "noUsername": "Username not set" },
+  "clients": {
+    "chatgptDesktop": "ChatGPT Desktop",
+    "desktop": "Desktop app",
+    "cli": "Command line",
+    "descriptions": {
+      "codex_desktop": "Work with files, coding tasks and agents in a desktop workspace.",
+      "workbuddy_cn": "An AI workspace for everyday office tasks and local files.",
+      "claude_desktop": "Chat, write and analyze documents in a desktop app.",
+      "codex": "Use Codex from your terminal for coding and automation.",
+      "claude_code": "Use Claude from your terminal to read, edit and debug code."
+    }
+  },
+  "clientAvailability": "Installed clients ({names}) cannot currently be configured. No reinstallation is needed. Refresh the client list or contact support.",
+  "catalogUnavailable": "The client catalog could not be refreshed. Check your connection and sign-in status, then try again. Client availability has not been updated.",
+  "availability": {
+    "LAUNCHER_ROUTING_NOT_CONFIGURED": "One-click setup has not been enabled on the String AI service. Contact support to configure launcher routing. Reinstalling your client or changing keys will not fix this; existing configurations are unchanged.",
+    "LAUNCHER_ROUTING_INVALID": "The service's launcher routing configuration is unavailable. Contact support. Your installed clients and existing configurations are unchanged.",
+    "CATALOG_UNAVAILABLE": "Client availability could not be verified. Check your connection and sign-in status, then refresh. New configuration is paused; existing files are unchanged.",
+    "CLIENT_NOT_AVAILABLE": "The service has not enabled this client's configuration or protocol yet. Contact support; no reinstallation is needed."
+    ,"KEY_NOT_AVAILABLE": "This key is no longer available. Refresh the list or manage your keys on the website."
+    ,"KEY_CLIENT_INCOMPATIBLE": "This key cannot be used with this client. Select another available key."
+    ,"MISSING_SECRET": "The selected key could not be retrieved. Refresh and retry. No key was created or rotated."
+  },
+  "selection": { "noClients": "No client is available. Check installation and availability in Client configuration first." },
+  "connection": {
+    "testing": "Sending hi and waiting for a complete reply...",
+    "busy": "Another connection test is running. Wait for it to finish.",
+    "title": "Test connection", "model": "Select a model", "cost": "Sends one real \"hi\" message with the key saved in this client's configuration. Standard API charges may apply. This checks the gateway, not the client's current session.", "send": "Send hi and test", "success": "{model} replied successfully ({latencyMs} ms).",
+    "errors": { "CONNECTION_CONFIG": "No valid String AI configuration found. Configure this client first.", "CONNECTION_NETWORK": "Connection timed out or the network is unavailable. Check your network and retry.", "CONNECTION_AUTH": "The key was rejected. Refresh your keys and configure again.", "CONNECTION_BALANCE": "The service rejected this request. Check your account status on the website.", "CONNECTION_PERMISSION": "This key cannot use the selected model or endpoint.", "CONNECTION_LIMIT": "The request was rate limited or its quota was exceeded. Try again later.", "CONNECTION_GATEWAY": "The gateway rejected the request. Try another authorized model or contact support.", "CONNECTION_OUTPUT_LIMIT": "The test reached its output limit before completing a reply. Choose another model or test in the client.", "CONNECTION_RESPONSE": "No complete model reply was received. The connection has not passed verification.", "CONNECTION_NO_MODELS": "No available models were returned for this key." }
+  },
+  "guide": {
+    "desktopFirst": "Start with ChatGPT Desktop: click Configure on the highlighted card. You can also choose another client.",
+    "installFirst": "Install the highlighted desktop app first, then configure it. You can also choose another client.",
+    "runningClient": "{name} is already running and may still use the previous key. Save your work, then restart to load the current configuration.",
+    "openExisting": "Open existing window only",
+    "pageCount": "{current} / {total}",
+    "endTutorial": "End tutorial",
+    "review": {
+      "signedIn": "You are signed in. Client setup uses existing keys from this String AI account.",
+      "clientDialog": "Close this setup window to choose another client. Browsing the tutorial does not close the window or discard your selection.",
+      "key": "After signing in, click Configure on a client card, then click an existing website key to save it. If no key is available, create one on the website first.",
+      "savedKey": "Your key is saved. Click Change key to return to the list, then click another key to save the replacement.",
+      "start": "Open the client as soon as the key is saved. Connection testing is optional and sends a real request that may incur API charges."
+    },
+    "location": { "login": "Sign in to start configuring your client.", "client": "Choose the client you want and click Configure on its card.", "unavailable": "Check the client status. If it is not installed, install it; if setup is unavailable, refresh or resolve the reported issue.", "key": "Click a key in the highlighted list to save it. If none are available, create one on the website, then return and refresh.", "bind": "Saving the selected key.", "test": "Connection testing is optional. Send hi and test sends a real request and may incur API charges.", "open": "Your key is saved. Click the highlighted Open or Restart button. A connection test is not required.", "working": "Waiting for the operation to finish...", "done": "Configuration saved; the client launch was requested." },
+    "title": "Get started", "login": "Sign in", "client": "Choose client", "key": "Bind key", "start": "Start", "next": "Continue", "back": "Back", "changeKey": "Change key", "noClient": "No installed and enabled client is available. Install a client below, then refresh.", "configured": "The key is saved for {name}. You can open the client now.", "open": "Open {name}", "restart": "Restart {name}", "restartWarning": "Save your work first. Restarting closes the running client and loads the new configuration.", "newSessionWarning": "The existing terminal session still uses its previous configuration. Open a new session to use the new key.",
+    "progressLabel": "Setup progress", "progress": "{count} of {total} steps complete", "probe": "Real hi connection test", "launch": "Open client", "finish": "Done", "finished": "{name}: launch requested", "finishedDetail": "Configuration saved and launch command sent. Continue in the newly opened client session.",
+    "states": { "pending": "Not started", "current": "Current step", "running": "In progress", "complete": "Complete", "failed": "Needs attention" },
+    "actions": { "login": "Sign in to authorize this launcher", "client": "Choose an available client", "install": "Get a client, then refresh its status", "refresh": "No client is available. Refresh its status", "continue": "Client selected. Continue to your key", "key": "Click an existing key to save it, or create one on the website", "bind": "Saving the selected key", "test": "Optional: choose a model and send one hi", "open": "Key saved. Ready to open", "working": "Waiting for the operation to finish...", "done": "Setup complete" }
+  },
+  "resources": { "title": "MCP / Skills / Prompts", "empty": "No local definitions found.", "backup": "Back up definitions", "saved": "Backup saved: {path}", "scope": "Local definitions only. Backups may contain credentials; keep them private. No plugins are executed or synchronized.", "unavailable": "Some definitions could not be read. No files were changed.", "size": "{count} bytes", "error": "Unable to read or back up local definitions. Check file permissions, format, size limits and symbolic links." }
+}

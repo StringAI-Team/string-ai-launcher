@@ -1,0 +1,21 @@
+{
+  "downloading": "正在下载",
+  "readyToConfigure": "选择密钥后即可配置此客户端。",
+  "configurationGuide": "配置指南",
+  "claudeDesktopConfig": "请使用 Claude Desktop 的第三方推理设置；启动器暂不向桌面版导入密钥。",
+  "uninstallGuide": "卸载指南",
+  "systemUninstall": "前往系统卸载",
+  "officialInstall": "打开官方安装入口",
+  "installConfirm": "确认后开始下载和安装。",
+  "packagePermission": "由安装包决定；Windows 系统服务需要管理员批准",
+  "errors": {
+    "INSTALL_ADMIN_REQUIRED": "Windows 要求管理员权限才能安装此包（0x80073D28），安装已停止。请使用官方安装入口或联系管理员，启动器不会自动重试。",
+    "INSTALL_TIMEOUT": "安装等待超时，启动器的辅助进程已停止；Windows 可能仍在完成部署，请先检查已安装应用再重试。",
+    "INSTALL_BUSY": "已有安装或卸载任务正在进行，请等待完成。",
+    "INSTALL_CLI_VERIFY_FAILED": "下载的 Codex CLI 无法运行或版本不符，已在替换当前版本之前停止安装。",
+    "INSTALL_CLI_VERIFY_TIMEOUT": "Codex CLI 验证超时，验证进程已停止，当前版本未被替换。",
+    "INSTALL_PACKAGE_INVALID": "Codex 安装包不完整或目录结构暂不支持，安装已停止。请更新启动器或使用官方安装入口。", "INSTALL_IDENTITY_FAILED": "安装包的身份、版本、架构或签名校验未通过，已停止安装。请使用官方安装入口。",
+    "INSTALL_WINDOWS_FAILED": "Windows 未能完成安装或注册。请检查系统部署日志，或使用官方安装入口；没有自动重试。",
+    "INSTALL_DOWNLOAD_FAILED": "下载或文件校验失败，请检查网络或使用官方安装入口。"
+  }
+}

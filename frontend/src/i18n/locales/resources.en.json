@@ -1,0 +1,19 @@
+{
+  "mcp": "MCP", "skills": "Skills", "prompts": "Prompts", "types": "Resource types",
+  "search": "Search resources", "client": "Client", "category": "Category", "source": "Source",
+  "allClients": "All clients", "allCategories": "All categories", "allSources": "All sources", "local": "Local",
+  "categories": { "general": "General", "image": "Image generation" },
+  "list": "Resources", "notAdded": "Not added", "enabled": "Enabled", "disabled": "Disabled", "status": "Status",
+  "enabledClients": "{count}/{total} enabled",
+  "enableItem": "Enable {name}", "disableItem": "Disable {name}", "version": "Version", "author": "Author", "path": "Location",
+  "content": "Content", "connection": "Connection", "selectItem": "Select a resource to view its details.",
+  "empty": "No local resources in this category.", "noResults": "No matching resources.",
+  "backup": "Back up local definitions", "backupSaved": "Backup saved: {path}",
+  "restart": "Saved. Restart the client or open a new session to apply the change.",
+  "error": "Could not read or update resources. Check file format, permissions, size limits and symbolic links, then refresh.",
+  "conflict": "The local configuration conflicts with this change. Nothing was overwritten. Check the configuration and refresh.",
+  "addToClient": "Add to {client}", "changeKey": "Change key", "selectKey": "Select an existing API key",
+  "keysError": "Could not load keys. Sign in and refresh.", "saving": "Saving…", "saveEnable": "Save and enable",
+  "installError": "Could not save the MCP configuration. Check your login, key status and local file permissions, then refresh.",
+  "localCredential": "Backups may contain API keys; keep them private."
+}

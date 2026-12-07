@@ -1,0 +1,21 @@
+{
+  "downloading": "Downloading",
+  "readyToConfigure": "Select a key to configure this client.",
+  "configurationGuide": "Configuration guide",
+  "claudeDesktopConfig": "Use Claude Desktop's third-party inference settings. Launcher does not yet import keys into Desktop.",
+  "uninstallGuide": "Uninstall guide",
+  "systemUninstall": "Uninstall in system settings",
+  "officialInstall": "Open official installer",
+  "installConfirm": "Download and installation start after confirmation.",
+  "packagePermission": "Depends on the package; Windows services require administrator approval",
+  "errors": {
+    "INSTALL_ADMIN_REQUIRED": "Windows requires administrator privileges for this package (0x80073D28). Installation has stopped. Use the official installer or ask an administrator; Launcher will not retry automatically.",
+    "INSTALL_TIMEOUT": "Installation exceeded the time limit. The Launcher helper has stopped; Windows may still be finishing deployment. Check installed apps before trying again.",
+    "INSTALL_BUSY": "An installation or uninstall is already in progress. Wait for it to finish.",
+    "INSTALL_CLI_VERIFY_FAILED": "The downloaded Codex CLI could not run or reported a different version. Installation stopped before replacing the current version.",
+    "INSTALL_CLI_VERIFY_TIMEOUT": "Codex CLI verification timed out. The verifier was stopped and the current version was not replaced.",
+    "INSTALL_PACKAGE_INVALID": "The Codex package is incomplete or uses an unsupported layout. Installation stopped. Update Launcher or use the official installer.", "INSTALL_IDENTITY_FAILED": "The package identity, version, architecture, or signature could not be verified. Installation stopped. Use the official installer.",
+    "INSTALL_WINDOWS_FAILED": "Windows could not install or register this package. Check Windows deployment logs, or use the official installer. No automatic retry was started.",
+    "INSTALL_DOWNLOAD_FAILED": "The download or checksum verification failed. Check your connection or use the official installer."
+  }
+}

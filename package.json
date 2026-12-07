@@ -1,0 +1,23 @@
+{
+  "name": "string-ai-launcher",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "repository": "https://github.com/StringAI-Team/string-ai-launcher",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:local": "tauri build --config src-tauri/tauri.local.conf.json",
+    "test:scripts": "node --test scripts/*.test.mjs",
+    "build:macos:adhoc": "APPLE_SIGNING_IDENTITY=- tauri build",
+    "release:version": "node scripts/set-version.mjs",
+    "release:prepare": "node scripts/prepare-release.mjs",
+    "tauri": "tauri",
+    "check": "cargo check --manifest-path src-tauri/Cargo.toml && npm --prefix frontend run build",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml && npm --prefix frontend test && npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4"
+  }
+}
