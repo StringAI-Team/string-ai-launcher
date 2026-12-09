@@ -290,9 +290,7 @@
       "restoredNeedRestart": "个人配置已恢复，请重启客户端后使用",
       "restored": "个人配置已恢复",
       "runningConfirmAgain": "{name} 正在运行。请再点一次「确认关闭并配置」以先关闭客户端，再写入配置",
-      "notLoggedIn": "请先登录后再配置客户端",
-      "launcherRoutingNotConfigured": "此客户端暂不可配置，请选择已有可用密钥或联系服务提供方。",
-      "launcherRoutingInvalid": "此客户端的服务暂不可用，请联系服务提供方。"
+      "notLoggedIn": "请先登录后再配置客户端"
     }
   },
   "home": {

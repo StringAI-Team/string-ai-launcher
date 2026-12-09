@@ -165,7 +165,10 @@ impl CatalogState {
         }
         // These shipped adapters import the user's selected key. Catalog routing
         // describes the legacy default key, not that key's protocol permissions.
-        if matches!(adapter.id, "codex" | "codex_desktop" | "workbuddy_cn") {
+        if matches!(
+            adapter.id,
+            "codex" | "codex_desktop" | "workbuddy_cn" | "claude_code"
+        ) {
             return None;
         }
         let (Some(tool), Some(templates)) = (&self.tool, &self.templates) else {
@@ -1240,12 +1243,12 @@ mod tests {
                 entry.enabled = false;
             }
             registry.set_catalogs(Some(tool), Some(templates), None);
-            for id in ["codex", "codex_desktop", "workbuddy_cn"] {
+            for id in ["codex", "codex_desktop", "workbuddy_cn", "claude_code"] {
                 assert!(registry.ensure_setup_available(id).is_ok());
             }
         }
         registry.clear_catalogs();
-        for id in ["codex", "codex_desktop", "workbuddy_cn"] {
+        for id in ["codex", "codex_desktop", "workbuddy_cn", "claude_code"] {
             assert!(registry.ensure_setup_available(id).is_ok());
         }
         assert!(registry.ensure_setup_available("unknown").is_err());
@@ -1253,64 +1256,26 @@ mod tests {
     }
 
     #[test]
-    fn unfinished_claude_adapter_still_requires_ready_catalog_and_template() {
+    fn selected_key_claude_setup_ignores_default_routing_catalog() {
         let registry = Registry::default();
-        assert!(registry.ensure_setup_available("claude_code").is_err());
-        let (tool, templates) = ready_catalogs();
-        registry.set_catalogs(Some(tool.clone()), Some(templates.clone()), None);
-        for adapter in ADAPTERS
-            .iter()
-            .filter(|adapter| adapter.id != "claude_desktop")
-        {
-            assert!(registry.ensure_setup_available(adapter.id).is_ok());
+        assert!(registry.ensure_setup_available("claude_code").is_ok());
+        for status in ["ready", "not_configured", "invalid", "unknown", ""] {
+            let (mut tool, mut templates) = ready_catalogs();
+            tool.routing.status = status.into();
+            templates.routing.status = status.into();
+            tool.tools.get_mut("claude_code").unwrap().status = "disabled".into();
+            templates.tools.get_mut("claude_code").unwrap().enabled = false;
+            registry.set_catalogs(Some(tool), Some(templates), None);
+            assert!(
+                registry.ensure_setup_available("claude_code").is_ok(),
+                "routing={status}"
+            );
         }
+        registry.clear_catalogs();
+        assert!(registry.ensure_setup_available("claude_code").is_ok());
         assert!(matches!(
             registry.ensure_setup_available("claude_desktop"),
             Err(LauncherError::ClientUnavailable("CLIENT_NOT_AVAILABLE"))
-        ));
-        for status in ["disabled", "coming_soon", "unknown", ""] {
-            let mut changed = tool.clone();
-            changed.tools.get_mut("claude_code").unwrap().status = status.into();
-            registry.set_catalogs(Some(changed), Some(templates.clone()), None);
-            assert!(matches!(
-                registry.ensure_setup_available("claude_code"),
-                Err(LauncherError::ClientUnavailable("CLIENT_NOT_AVAILABLE"))
-            ));
-        }
-        let mut disabled_template = templates.clone();
-        disabled_template
-            .tools
-            .get_mut("claude_code")
-            .unwrap()
-            .enabled = false;
-        registry.set_catalogs(Some(tool.clone()), Some(disabled_template), None);
-        assert!(registry.ensure_setup_available("claude_code").is_err());
-        registry.set_catalogs(Some(tool), None, None);
-        assert!(registry.ensure_setup_available("claude_code").is_err());
-    }
-
-    #[test]
-    fn incomplete_claude_support_blocks_setup_before_file_writes() {
-        let registry = Registry::default();
-        for (status, code) in [
-            ("not_configured", "LAUNCHER_ROUTING_NOT_CONFIGURED"),
-            ("invalid", "LAUNCHER_ROUTING_INVALID"),
-            ("unknown", "CATALOG_UNAVAILABLE"),
-        ] {
-            let (mut tool, templates) = ready_catalogs();
-            tool.routing.status = status.into();
-            registry.set_catalogs(Some(tool), Some(templates), None);
-            assert!(
-                matches!(registry.one_click_setup("claude_code", settings::DEFAULT_BASE_URL, "never-write", &ClientModels::default(), 9, 0), Err(LauncherError::ClientUnavailable(actual)) if actual == code)
-            );
-        }
-        let (tool, templates) = ready_catalogs();
-        registry.set_catalogs(Some(tool), Some(templates), None);
-        assert!(registry.ensure_setup_available("claude_code").is_ok());
-        registry.set_catalogs(None, None, None);
-        assert!(matches!(
-            registry.ensure_setup_available("claude_code"),
-            Err(LauncherError::ClientUnavailable("CATALOG_UNAVAILABLE"))
         ));
     }
 
