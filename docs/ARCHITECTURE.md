@@ -11,7 +11,7 @@ Vue 界面 -> bridge.ts -> Tauri commands -> Rust 服务与客户端适配器
 
 渲染层负责展示、用户确认和进度。Rust 主进程负责凭据、网络调用、路径校验与文件修改。
 服务端能力目录决定工具是否可配置；本地注册表决定本机是否具备对应检测、安装或启动实现。
-服务可用性、本机安装状态与实际连接成功是独立状态。
+服务可用性、本机安装状态与实际连接成功是独立状态。Codex、WorkBuddyCN 与 Claude CLI 使用用户所选普通 Key；默认 Launcher composite 路由目录不作为这些已实现配置适配器的准入条件。Claude CLI 连接能力通过 Anthropic Messages 显式测试和网关权限判定，Claude Desktop 仍由服务端目录保持未开放。
 
 | 模块 | 职责 |
 | --- | --- |

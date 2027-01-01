@@ -162,12 +162,6 @@ function setupErrorText(error: unknown): string {
     return t(`experience.connection.errors.${error.code}`)
   }
   const text = errorText(error)
-  if (text.includes('LAUNCHER_ROUTING_NOT_CONFIGURED')) {
-    return t('main.msg.launcherRoutingNotConfigured')
-  }
-  if (text.includes('LAUNCHER_ROUTING_INVALID')) {
-    return t('main.msg.launcherRoutingInvalid')
-  }
   if (text.includes('WORKBUDDY_RUNNING')) {
     return t('main.msg.workBuddyRunning')
   }

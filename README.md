@@ -18,7 +18,7 @@ String AI 桌面启动器：在一个窗口中检测、安装、配置和启动�
 | Codex CLI | `codex` | 检测、受管安装、模型配置、启动；直接卸载须确认受管所有权 |
 | ChatGPT 桌面端 / Codex Desktop | `codex_desktop` | 检测、安装计划、共享 Codex 配置、打开/重启 |
 | WorkBuddyCN | `workbuddy_cn` | 检测、配置合并、模型同步、打开；获取/卸载方式随平台而异 |
-| Claude CLI | `claude_code` | 检测、打开官方安装指南、启动；自动配置取决于服务端能力目录 |
+| Claude CLI | `claude_code` | 检测、使用已选普通 Key 配置 Anthropic Messages、显式测试连接、打开与启动；不依赖默认路由目录 |
 | Claude Desktop | `claude_desktop` | 检测、打开、官方下载与配置指南；暂不支持模型 Key 自动配置 |
 
 Codex CLI 与桌面端共用用户配置。安装、重启和配置修改均需用户操作；启动成功不等于客户端会话或协议验证成功。

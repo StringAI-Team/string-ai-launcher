@@ -3,6 +3,7 @@ import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import { invoke } from '@tauri-apps/api/core'
 import HomeView from '../components/HomeView.vue'
 import ConnectionCheck from '../components/ConnectionCheck.vue'
+import ClientAvailability from '../components/ClientAvailability.vue'
 import KeyActions from '../components/KeyActions.vue'
 import MainView from '../components/MainView.vue'
 import SettingsSheet from '../components/SettingsSheet.vue'
@@ -30,6 +31,24 @@ beforeEach(() => {
 })
 
 describe('launcher experience', () => {
+  it('does not show a default-route warning when selected-key clients are available', () => {
+    const clients = [{
+      id: 'claude_code',
+      name: 'Claude CLI',
+      installed: true,
+      enabled: true,
+      status: 'stable',
+    }, {
+      id: 'codex_desktop',
+      name: 'Codex Desktop',
+      installed: true,
+      enabled: true,
+      status: 'stable',
+    }] as ClientStatus[]
+    const wrapper = mount(ClientAvailability, { ...options, props: { clients } })
+
+    expect(wrapper.find('[role=status]').exists()).toBe(false)
+  })
   it('offers website key management only and requires confirmation before opening', async () => {
     mockInvoke.mockResolvedValue(undefined)
     const wrapper = mount(KeyActions, { ...options, props: { empty: true } })

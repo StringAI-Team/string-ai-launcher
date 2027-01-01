@@ -290,9 +290,7 @@
       "restoredNeedRestart": "Personal config restored; restart the client to use it",
       "restored": "Personal config restored",
       "runningConfirmAgain": "{name} is running. Click “Close and configure” again to close it before writing config",
-      "notLoggedIn": "Sign in before configuring clients",
-      "launcherRoutingNotConfigured": "This client is not ready for configuration. Select an available key or contact your service provider.",
-      "launcherRoutingInvalid": "The service for this client is unavailable. Contact your service provider."
+      "notLoggedIn": "Sign in before configuring clients"
     }
   },
   "home": {

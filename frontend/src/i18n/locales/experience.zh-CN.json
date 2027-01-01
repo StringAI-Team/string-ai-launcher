@@ -17,8 +17,6 @@
   "clientAvailability": "{names} 已安装，但目前暂时无法配置，无需重新安装。请刷新客户端列表，仍不可用时联系支持。",
   "catalogUnavailable": "客户端目录刷新失败，请检查网络和登录状态后重试。本次没有更新客户端可用状态。",
   "availability": {
-    "LAUNCHER_ROUTING_NOT_CONFIGURED": "String AI 服务端尚未开通一键配置，请联系支持配置启动器路由。重装客户端或更换密钥无法解决；现有配置不会被修改。",
-    "LAUNCHER_ROUTING_INVALID": "服务端的启动器路由配置暂不可用，请联系支持。已安装的客户端和现有配置不会被修改。",
     "CATALOG_UNAVAILABLE": "暂时无法确认客户端是否可配置，请检查网络和登录状态后刷新。已暂停新的配置操作，现有文件不会被修改。",
     "CLIENT_NOT_AVAILABLE": "服务端尚未开放该客户端的配置或协议，请联系支持，无需重新安装。"
     ,"KEY_NOT_AVAILABLE": "所选密钥已不可用，请刷新列表或去主站管理密钥。"

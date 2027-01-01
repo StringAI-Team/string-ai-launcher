@@ -17,8 +17,6 @@
   "clientAvailability": "Installed clients ({names}) cannot currently be configured. No reinstallation is needed. Refresh the client list or contact support.",
   "catalogUnavailable": "The client catalog could not be refreshed. Check your connection and sign-in status, then try again. Client availability has not been updated.",
   "availability": {
-    "LAUNCHER_ROUTING_NOT_CONFIGURED": "One-click setup has not been enabled on the String AI service. Contact support to configure launcher routing. Reinstalling your client or changing keys will not fix this; existing configurations are unchanged.",
-    "LAUNCHER_ROUTING_INVALID": "The service's launcher routing configuration is unavailable. Contact support. Your installed clients and existing configurations are unchanged.",
     "CATALOG_UNAVAILABLE": "Client availability could not be verified. Check your connection and sign-in status, then refresh. New configuration is paused; existing files are unchanged.",
     "CLIENT_NOT_AVAILABLE": "The service has not enabled this client's configuration or protocol yet. Contact support; no reinstallation is needed."
     ,"KEY_NOT_AVAILABLE": "This key is no longer available. Refresh the list or manage your keys on the website."
