@@ -2,6 +2,7 @@
 
 先阅读 [README](README.md) 与 [架构说明](docs/ARCHITECTURE.md)。本仓库可独立安装依赖、构建和测试。
 功能修改应使用短期分支并提交 Pull Request，描述问题、实现、验证平台和仍未验证的行为。
+客户端改动在本仓库维护。Launcher CI 在 Windows 上检查前端、Rust 和发行脚本，不签名、不发布，也不需要生产凭据。
 
 ## 本地验证
 
